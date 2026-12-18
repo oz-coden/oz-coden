@@ -1,8 +1,8 @@
 # 👋 oz-coden
 
-ゲーム開発やゼミ発表で自分が使いたい道具を作っています。整数の性質を、数学とプログラミングの両面から調べるのも好きです。
+ゲーム開発で自分が使いたい道具を作っています。整数の性質を、数学とプログラミングの両面から調べるのも好きです。
 
-I build tools for making games and giving presentations, and I use code to explore number theory.
+I build tools for making games, and I use code to explore number theory.
 
 [Website](https://oz-coden.com/) · [Browser tools](https://tools.oz-coden.com/) · [Games](https://play.oz-coden.com/) · [Docs and demos](https://github.oz-coden.com/) · [X (@oz_coden)](https://x.com/oz_coden)
 
