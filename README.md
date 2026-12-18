@@ -1,34 +1,40 @@
-# 👋 Hi, I’m @oz-coden
-  
-I am a solo developer who enjoys building simple and practical applications.   
-From game development to creating utility tools, I like the process of designing algorithms, abstraction and structuring code.
+# 👋 oz-coden
 
+ゲーム開発で自分が使いたい道具を作っています。整数の性質を、数学とプログラミングの両面から調べるのも好きです。
 
-## Skills & Technologies
+I build tools for making games, and I use code to explore number theory.
 
-### Languages
-- **Primary**: Java / C# 
-- **Secondary**: Python / JavaScript (HTML, CSS)
-- **Others**: C / Visual Basic / Lua / Lisp (Racket & Carp | a little bit)
+[Website](https://oz-coden.com/) · [Browser tools](https://tools.oz-coden.com/) · [Games](https://play.oz-coden.com/) · [Docs and demos](https://github.oz-coden.com/) · [X (@oz_coden)](https://x.com/oz_coden)
 
-### Tools & Environments
-- **Editors & IDEs**: Visual Studio / Visual Studio Code / IntelliJ IDEA
-- **Game Engine**: Unity
-- **Others**: AWS / Replit
+<details>
+<summary>English — Projects, research, and interests</summary>
 
-## Preferences & Development Style
-- **Style:** Solo Development.
-- **Favorites:** Algorithm design, Object-Oriented Programming (OOP), code abstraction, and structuring.
-- **Philosophy:** I prefer building things that are simple, solid, and practical.
+## Selected projects
 
-## What I Do & Interests
-- **Tool, Game & Mod Development:** Making tools with C#, Building games using Unity (C#) & Visual Studio Code, and creating Minecraft mods/plugins with Java & IntelliJ IDEA.
-- **General Programming:** Developing web frontends and practical utility tools using VS Code.
-- **Localization & Translation:** Experienced in translating games, and mods with resource packs.
-- **Interests:** Security, Cryptography, Algorithm, Abstraction, and Networking. 
+- **[Simpresentary](https://github.com/oz-coden/Simpresentary)** lets me read my notes and step through diagrams and animations from my phone while the audience sees only the presentation.
+- **[Simpludify](https://github.com/oz-coden/Simpludify)** is a TypeScript engine for 2D games. Its fixed-step simulation can run without a browser, so I can test game logic without rendering a frame.
+- **[Hagent](https://github.com/oz-coden/Hagent)** is a set of TypeScript libraries for building AI agents. Applications can share the same execution loop across a CLI and a web interface.
 
-## 📫 How to reach me
+## Research
 
-- **Discord**: @oz_coden
+Which integers can you represent by adding and subtracting powers of nonnegative integers? In **[Power-Sum Equations](https://github.com/oz-coden/power-sum-equations)**, I study how the answer changes with the exponent and the number of terms on each side. I combine mathematical proofs with computational searches.
 
-<!--<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=oz-coden&show_icons=true&locale=ja&layout=compact&theme=dark" />-->
+## Other interests
+
+I work with TypeScript, Java, C#, and Python. I’ve also built Minecraft mods and plugins, made games in Unity, and translated games and mods into Japanese. I’m especially interested in algorithms, cryptography, and networking.
+
+</details>
+
+## 主な制作物
+
+- **[Simpresentary](https://github.com/oz-coden/Simpresentary)** — スマホで原稿を読みながら、図やアニメーションを手元で操作できるプレゼンテーションソフトです。スクリーンには発表用の画面だけを映せます。
+- **[Simpludify](https://github.com/oz-coden/Simpludify)** — TypeScript製の2Dゲームエンジンです。ゲーム内の時間を一定の刻みで進め、ブラウザを開かずにゲームのロジックをテストできます。
+- **[Hagent](https://github.com/oz-coden/Hagent)** — AIエージェントを組み立てるためのTypeScriptライブラリ群です。CLIやWebなど、異なる操作画面で同じ実行処理を共有できます。
+
+## 研究
+
+同じ次数のべき乗を足したり引いたりすると、どんな整数を表せるのか。[Power-Sum Equations](https://github.com/oz-coden/power-sum-equations) では、次数や足す項・引く項の個数によって答えがどう変わるかを、数学的な証明と計算機探索で調べています。
+
+## 技術と関心
+
+主に TypeScript、Java、C#、Python を使います。MinecraftのMod・プラグイン制作やUnityでのゲーム開発、ゲームやModの日本語化にも取り組んできました。アルゴリズム、暗号、ネットワークに関心があります。
